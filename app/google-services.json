@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "261895549779",
+    "project_id": "live-score-b4155",
+    "storage_bucket": "live-score-b4155.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:261895549779:android:e5418362d792435f5c27a6",
+        "android_client_info": {
+          "package_name": "com.ubaya.livescore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGfA4DBawrxFVwhmgrBlX0DavhGfoetbc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
